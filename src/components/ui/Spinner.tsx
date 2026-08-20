@@ -1,0 +1,1 @@
+export function Spinner({label='Učitavanje'}:{label?:string}){return <div className="flex min-h-40 items-center justify-center gap-3 text-sm text-muted"><span className="size-5 animate-spin rounded-full border-2 border-brand-100 border-t-brand-600"/><span>{label}…</span></div>}
